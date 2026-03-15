@@ -43,16 +43,16 @@
             position: fixed;
             top: 0;
             width: 100%;
-            background: rgba(255, 255, 255, 0.95);
+            background: rgba(26, 54, 93, 0.98);
             backdrop-filter: blur(10px);
             z-index: 1000;
-            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
         }
 
         .nav-container {
             max-width: 1200px;
             margin: 0 auto;
-            padding: 1rem 2rem;
+            padding: 0.75rem 2rem;
             display: flex;
             justify-content: space-between;
             align-items: center;
@@ -61,35 +61,35 @@
         .logo {
             display: flex;
             align-items: center;
-            gap: 0.75rem;
+            gap: 0.5rem;
             text-decoration: none;
         }
 
         .logo img {
-            height: 45px;
+            height: 35px;
             width: auto;
         }
 
         .logo-text {
             font-family: 'Playfair Display', serif;
-            font-size: 1.5rem;
+            font-size: 1.2rem;
             font-weight: 700;
-            color: var(--primary);
+            color: white;
         }
 
         .nav-links {
             display: flex;
-            gap: 2.5rem;
+            gap: 1.5rem;
             list-style: none;
         }
 
         .nav-links a {
             text-decoration: none;
-            color: var(--dark);
+            color: rgba(255, 255, 255, 0.9);
             font-weight: 500;
-            font-size: 0.9rem;
-            text-transform: uppercase;
-            letter-spacing: 0.5px;
+            font-size: 0.85rem;
+            text-transform: none;
+            letter-spacing: 0.3px;
             transition: color 0.3s;
         }
 
@@ -289,9 +289,17 @@
 
         .clubs-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            grid-template-columns: repeat(2, 1fr);
             gap: 2.5rem;
             margin-top: 3rem;
+        }
+
+        .club-card.large {
+            grid-column: span 1;
+        }
+
+        .club-card.large img {
+            height: 350px;
         }
 
         .club-card {
@@ -460,6 +468,9 @@
                 <li><a href="#inicio">Inicio</a></li>
                 <li><a href="#nosotros">Nosotros</a></li>
                 <li><a href="#instalaciones">Instalaciones</a></li>
+                <li><a href="#asignaturas">Asignaturas</a></li>
+                <li><a href="#horario">Horario</a></li>
+                <li><a href="#deportes">Deportes</a></li>
                 <li><a href="#clubes">Clubes</a></li>
                 <li><a href="#contacto">Contacto</a></li>
             </ul>
@@ -487,9 +498,9 @@
                     <img src="Images/classroom-2.jpeg" alt="Aula de clases">
                 </div>
                 <div class="about-content">
-                    <h3>Excelencia en Educación</h3>
-                    <p>En Academia Costa Azul, creemos que cada estudiante tiene un potencial ilimitado. Nuestro compromiso es proporcionar un ambiente de aprendizaje estimulante que fomente el crecimiento académico, personal y social.</p>
-                    <p>Ubicada en el corazón de Palma de Mallorca, nuestra academia combina la excelencia académica con el entorno mediterráneo, creando una experiencia educativa única que prepara a los estudiantes para un mundo global.</p>
+                    <h3>Escuela Secundaria</h3>
+                    <p>Academia Costa Azul es una escuela secundaria que se sitúa en una colina, en la Calle del Mar, 100, 07015 Palma de Mallorca, España. Tiene vistas impresionantes del mar, al puerto y a la Catedral de Palma.</p>
+                    <p>Cada día, los estudiantes asisten a las clases e interactúan con sus compañeros. Por la tarde, después de clases, los estudiantes pueden relajarse en la escuela, practicar deportes y realizar actividades extraescolares.</p>
                 </div>
             </div>
         </div>
@@ -503,32 +514,71 @@
         </div>
         <div class="facilities-grid">
             <div class="facility-card">
-                <img src="Images/science-lab.jpeg" alt="Laboratorio de Ciencias">
-                <div class="facility-content">
-                    <h3>Laboratorio de Ciencias</h3>
-                    <p>Equipado con tecnología de vanguardia para experimentos de física, química y biología. Los estudiantes exploran el mundo científico hands-on.</p>
-                </div>
-            </div>
-            <div class="facility-card">
-                <img src="Images/library.jpeg" alt="Biblioteca">
-                <div class="facility-content">
-                    <h3>Biblioteca Moderna</h3>
-                    <p>Más de 10,000 libros, zonas de estudio tranquilas y acceso a recursos digitales. Un espacio ideal para la investigación y lectura.</p>
-                </div>
-            </div>
-            <div class="facility-card">
-                <img src="Images/cafeteria.jpeg" alt="Comedor">
-                <div class="facility-content">
-                    <h3>Comedor Saludable</h3>
-                    <p>Comida nutritiva y deliciosa preparada diariamente. Promovemos hábitos alimenticios saludables desde la infancia.</p>
-                </div>
-            </div>
-            <div class="facility-card">
                 <img src="Images/classroom.jpeg" alt="Aulas">
                 <div class="facility-content">
-                    <h3>Aulas Tecnológicas</h3>
-                    <p>Salones equipados con pizarras interactivas, computadoras y conexión a internet de alta velocidad para aprendizaje digital.</p>
+                    <h3>Las Aulas</h3>
+                    <p>Las aulas son muy grandes y modernas. Puede tener veinte estudiantes por aula. Las vistas desde las aulas son muy hermosas con vistas al mar y a la Catedral de Palma.</p>
                 </div>
+            </div>
+            <div class="facility-card">
+                <img src="Images/science-lab.jpeg" alt="Laboratorio de Química">
+                <div class="facility-content">
+                    <h3>Laboratorios Especializados</h3>
+                    <p>Contamos con laboratorios de química, física, biología, dibujo, idiomas, y una sala de computadores. También tenemos auditorio y sala de teatro.</p>
+                </div>
+            </div>
+            <div class="facility-card">
+                <img src="Images/cafeteria.jpeg" alt="Cafeterías">
+                <div class="facility-content">
+                    <h3>Cafeterías</h3>
+                    <p>Hay dos cafeterías: una en la terraza principal y una en el comedor. Tienen una variedad de meriendas, comidas y bebidas en venta. ¡La comida es muy deliciosa!</p>
+                </div>
+            </div>
+            <div class="facility-card">
+                <img src="Images/library.jpeg" alt="Bibliotecas">
+                <div class="facility-content">
+                    <h3>Bibliotecas y Zonas de Estudio</h3>
+                    <p>Hay dos bibliotecas en la escuela. Una tiene vistas al mar. La otra está situada en el centro del edificio. Hay algunas zonas de estudios en el interior y exterior.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Subjects Section -->
+    <section id="asignaturas">
+        <div class="section-title">
+            <h2>Asignaturas Ofrecidas</h2>
+            <p>La Academia Costa Azul ofrece una amplia variedad de asignaturas.</p>
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; max-width: 1000px; margin: 0 auto;">
+            <div style="background: white; padding: 1.5rem; border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.08);">
+                <ul style="list-style: none; padding: 0; line-height: 2;">
+                    <li>El inglés</li>
+                    <li>El dibujo técnico</li>
+                    <li>El francés</li>
+                    <li>El arte</li>
+                    <li>El español</li>
+                    <li>La cocina</li>
+                    <li>La historia</li>
+                    <li>El portugués</li>
+                    <li>La geografía</li>
+                    <li>Los estudios sociales</li>
+                </ul>
+            </div>
+            <div style="background: white; padding: 1.5rem; border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.08);">
+                <ul style="list-style: none; padding: 0; line-height: 2;">
+                    <li>El latín</li>
+                    <li>Los principios de negocios</li>
+                    <li>Las matemáticas</li>
+                    <li>La contabilidad</li>
+                    <li>La biología</li>
+                    <li>La educación familiar</li>
+                    <li>La química</li>
+                    <li>La física</li>
+                    <li>La religión</li>
+                    <li>El deporte</li>
+                    <li>La informática</li>
+                </ul>
             </div>
         </div>
     </section>
@@ -537,48 +587,150 @@
     <section id="clubes" class="clubs">
         <div class="clubs-container">
             <div class="section-title">
-                <h2>Clubes y Actividades</h2>
-                <p>Desarrolla tus talentos y pasiones fuera del salón de clases.</p>
+                <h2>Clubes y Actividades Extraescolares</h2>
+                <p>Los estudiantes pueden participar en muchos clubs.</p>
             </div>
             <div class="clubs-grid">
-                <div class="club-card">
-                    <img src="Clubs/robotics-club.jpeg" alt="Club de Robótica">
+                <div class="club-card large">
+                    <img src="Clubs/robotics-club.jpeg" alt="Club de Informática/Robótica">
                     <div class="club-content">
-                        <h3>Club de Robótica</h3>
-                        <p>Diseña, construye y programa robots. Participa en competiciones nacionales e internacionales. Aprende STEM de manera divertida.</p>
+                        <h3>Club de Informática / Robótica</h3>
+                        <p>Aprende sobre programación, robótica y tecnología. Desarrolla habilidades tecnológicas para el futuro.</p>
+                    </div>
+                </div>
+                <div class="club-card large">
+                    <img src="Clubs/badminton-court.jpeg" alt="Club de Bádminton e Interacción">
+                    <div class="club-content">
+                        <h3>Club de Bádminton e Interacción</h3>
+                        <p>Practica bádminton mientras desarrollas habilidades sociales y trabajas en equipo con tus compañeros.</p>
                     </div>
                 </div>
                 <div class="club-card">
-                    <img src="Clubs/badminton-court.jpeg" alt="Club de Bádminton">
                     <div class="club-content">
-                        <h3>Club de Bádminton</h3>
-                        <p>Desarrolla habilidades deportivas, trabajo en equipo y disciplina. Entrenamientos profesionales y competiciones interescolares.</p>
+                        <h3>Club de Lenguas</h3>
+                        <p>Practica diferentes idiomas incluyendo inglés, francés y portugués. Mejora tus habilidades lingüísticas.</p>
+                    </div>
+                </div>
+                <div class="club-card">
+                    <div class="club-content">
+                        <h3>Club de Buceo y Ciencias</h3>
+                        <p>Explora el mundo submarino mientras aprendes sobre ciencias marinas y el ecosistema mediterráneo.</p>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
+    <!-- Timetable Section -->
+    <section id="horario">
+        <div class="section-title">
+            <h2>Horario Escolar</h2>
+            <p>El día comienza a las ocho y media de la mañana.</p>
+        </div>
+        <div style="background: white; border-radius: 20px; overflow: hidden; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08); max-width: 900px; margin: 0 auto;">
+            <div style="background: var(--primary); color: white; padding: 1.5rem; text-align: center;">
+                <h3 style="margin: 0; color: white;">Un Día Típico</h3>
+            </div>
+            <div style="padding: 2rem;">
+                <div style="display: grid; grid-template-columns: auto 1fr auto; gap: 1rem; border-bottom: 1px solid #eee; padding: 1rem 0; align-items: center;">
+                    <div style="font-weight: 600; color: var(--secondary);">8:30 – 8:45</div>
+                    <div>Asamblea</div>
+                    <div style="color: #888; font-size: 0.9rem;">El auditorio</div>
+                </div>
+                <div style="display: grid; grid-template-columns: auto 1fr auto; gap: 1rem; border-bottom: 1px solid #eee; padding: 1rem 0; align-items: center;">
+                    <div style="font-weight: 600; color: var(--secondary);">8:45 – 9:00</div>
+                    <div>Pasar lista</div>
+                    <div style="color: #888; font-size: 0.9rem;">Salón de clase</div>
+                </div>
+                <div style="display: grid; grid-template-columns: auto 1fr auto; gap: 1rem; border-bottom: 1px solid #eee; padding: 1rem 0; align-items: center;">
+                    <div style="font-weight: 600; color: var(--secondary);">9:00 – 9:45</div>
+                    <div>Las matemáticas</div>
+                    <div style="color: #888; font-size: 0.9rem;">Las aulas</div>
+                </div>
+                <div style="display: grid; grid-template-columns: auto 1fr auto; gap: 1rem; border-bottom: 1px solid #eee; padding: 1rem 0; align-items: center;">
+                    <div style="font-weight: 600; color: var(--secondary);">9:45 – 10:30</div>
+                    <div>La química</div>
+                    <div style="color: #888; font-size: 0.9rem;">El laboratorio</div>
+                </div>
+                <div style="display: grid; grid-template-columns: auto 1fr auto; gap: 1rem; border-bottom: 1px solid #eee; padding: 1rem 0; align-items: center;">
+                    <div style="font-weight: 600; color: var(--secondary);">10:30 – 10:50</div>
+                    <div>El descanso</div>
+                    <div style="color: #888; font-size: 0.9rem;">—</div>
+                </div>
+                <div style="display: grid; grid-template-columns: auto 1fr auto; gap: 1rem; border-bottom: 1px solid #eee; padding: 1rem 0; align-items: center;">
+                    <div style="font-weight: 600; color: var(--secondary);">10:50 – 11:35</div>
+                    <div>La contabilidad</div>
+                    <div style="color: #888; font-size: 0.9rem;">La aula</div>
+                </div>
+                <div style="display: grid; grid-template-columns: auto 1fr auto; gap: 1rem; border-bottom: 1px solid #eee; padding: 1rem 0; align-items: center;">
+                    <div style="font-weight: 600; color: var(--secondary);">11:35 – 12:20</div>
+                    <div>El español</div>
+                    <div style="color: #888; font-size: 0.9rem;">El laboratorio de idiomas</div>
+                </div>
+                <div style="display: grid; grid-template-columns: auto 1fr auto; gap: 1rem; border-bottom: 1px solid #eee; padding: 1rem 0; align-items: center;">
+                    <div style="font-weight: 600; color: var(--secondary);">12:20 – 13:45</div>
+                    <div>El almuerzo</div>
+                    <div style="color: #888; font-size: 0.9rem;">—</div>
+                </div>
+                <div style="display: grid; grid-template-columns: auto 1fr auto; gap: 1rem; border-bottom: 1px solid #eee; padding: 1rem 0; align-items: center;">
+                    <div style="font-weight: 600; color: var(--secondary);">13:45 – 14:30</div>
+                    <div>El dibujo técnico</div>
+                    <div style="color: #888; font-size: 0.9rem;">El laboratorio de dibujo</div>
+                </div>
+                <div style="display: grid; grid-template-columns: auto 1fr auto; gap: 1rem; padding: 1rem 0; align-items: center;">
+                    <div style="font-weight: 600; color: var(--secondary);">14:30 – 16:30</div>
+                    <div>Actividades extraescolares</div>
+                    <div style="color: #888; font-size: 0.9rem;">—</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sports Section -->
+    <section id="deportes" class="clubs">
+        <div class="clubs-container">
+            <div class="section-title">
+                <h2>Deportes Ofrecidos</h2>
+                <p>La escuela tiene excelentes instalaciones deportivas.</p>
+            </div>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2rem; margin-top: 3rem; text-align: center;">
+                <div style="background: rgba(255, 255, 255, 0.1); padding: 2rem; border-radius: 15px;">
+                    <h3 style="color: white;">El Fútbol</h3>
+                </div>
+                <div style="background: rgba(255, 255, 255, 0.1); padding: 2rem; border-radius: 15px;">
+                    <h3 style="color: white;">El Tenis</h3>
+                </div>
+                <div style="background: rgba(255, 255, 255, 0.1); padding: 2rem; border-radius: 15px;">
+                    <h3 style="color: white;">La Natación</h3>
+                </div>
+                <div style="background: rgba(255, 255, 255, 0.1); padding: 2rem; border-radius: 15px;">
+                    <h3 style="color: white;">El Bádminton</h3>
+                </div>
+            </div>
+            <p style="text-align: center; margin-top: 2rem; color: rgba(255, 255, 255, 0.8);">La escuela tiene una piscina, un campo, tres canchas de tenis y cuatro canchas de bádminton.</p>
+        </div>
+    </section>
+
     <!-- Info Section -->
     <section>
         <div class="section-title">
-            <h2>Colegio San José en Números</h2>
+            <h2>Academia Costa Azul en Números</h2>
         </div>
         <div class="info-grid">
             <div class="info-card">
-                <div class="info-number">25+</div>
-                <h3>Años de Experiencia</h3>
-                <p>Formando líderes del mañana</p>
+                <div class="info-number">21</div>
+                <h3>Asignaturas</h3>
+                <p>Amplia variedad académica</p>
             </div>
             <div class="info-card">
-                <div class="info-number">500+</div>
-                <h3>Estudiantes</h3>
-                <p>Comunidad diversa y unida</p>
+                <div class="info-number">4</div>
+                <h3>Clubes</h3>
+                <p>Actividades extraescolares</p>
             </div>
             <div class="info-card">
-                <div class="info-number">50+</div>
-                <h3>Profesores</h3>
-                <p>Personal altamente cualificado</p>
+                <div class="info-number">4</div>
+                <h3>Deportes</h3>
+                <p>Fútbol, tenis, natación, bádminton</p>
             </div>
         </div>
     </section>
@@ -589,10 +741,10 @@
             <h2>¿Listo para Únete?</h2>
             <p>Contáctanos hoy para obtener más información sobre matrículas y visitas guiadas.</p>
             <div class="contact-info">
-                <div>📍 Palma de Mallorca, España</div>
-                <div>📞 +34 971 123 456</div>
-                <div>✉️ info@academiacostazul.edu</div>
-                <div>🕐 Lunes - Viernes: 8:00 AM - 5:00 PM</div>
+                <div>Calle del Mar, 100, 07015 Palma de Mallorca, España</div>
+                <div>+34 971 123 456</div>
+                <div>info@academiacostazul.edu</div>
+                <div>Lunes - Viernes: 8:30 AM - 4:30 PM (Actividades hasta 16:30)</div>
             </div>
         </div>
     </section>
